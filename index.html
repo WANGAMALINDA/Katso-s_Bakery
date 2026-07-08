@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dimakatso's Bakery — Fresh, Homemade, Made with Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">Dimakatso's <span>Bakery</span></a>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#order">Order</a></li>
+    </ul>
+    <a class="nav-cta" href="https://wa.me/27658123614?text=Hi%20Dimakatso's%20Bakery%2C%20I'd%20like%20to%20place%20an%20order" target="_blank" rel="noopener">WhatsApp Us</a>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#menu">Menu</a>
+    <a href="#about">Our Story</a>
+    <a href="#order">Order</a>
+    <a href="https://wa.me/27658123614" target="_blank" rel="noopener" class="mobile-cta">WhatsApp Us</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Home bakery &middot; Baked to order</p>
+      <h1>Warm bread,<br>sweet cakes,<br><em>made by hand.</em></h1>
+      <p class="hero-sub">Every loaf, cake and pastry from Dimakatso's Bakery is baked fresh in small batches — no shortcuts, no shelf life, just real ingredients and time.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/27658123614?text=Hi%20Dimakatso's%20Bakery%2C%20I'd%20like%20to%20place%20an%20order" target="_blank" rel="noopener" class="btn-primary">Order on WhatsApp</a>
+        <a href="#menu" class="btn-ghost">See the menu</a>
+      </div>
+    </div>
+    <div class="ticket" aria-hidden="false">
+      <div class="ticket-hole"></div>
+      <p class="ticket-label">Today's Fresh Bake</p>
+      <p class="ticket-item" id="ticketItem">Cinnamon Swirl Loaf</p>
+      <div class="ticket-divider"></div>
+      <p class="ticket-baker">Baked by</p>
+      <p class="ticket-name">Innocentia Dimakatso</p>
+      <div class="ticket-hole ticket-hole-bottom"></div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="menu">
+  <div class="section-inner">
+    <p class="eyebrow center">The Menu</p>
+    <h2 class="section-title center">Something fresh for every table</h2>
+
+    <div class="menu-category">
+      <h3>Breads</h3>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h4>Farmhouse White Loaf</h4>
+          <p>Soft-crumbed daily bread, baked every morning.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Cinnamon Swirl Loaf</h4>
+          <p>Sweet bread laced with cinnamon sugar, glazed warm.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Seeded Brown Bread</h4>
+          <p>Wholewheat loaf topped with sunflower and sesame seeds.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Cakes &amp; Bakes</h3>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h4>Vanilla Butter Cake</h4>
+          <p>Classic layered sponge with smooth buttercream.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Chocolate Fudge Cake</h4>
+          <p>Rich cocoa sponge, dark chocolate ganache finish.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Custom Celebration Cakes</h4>
+          <p>Birthdays, weddings &amp; special orders — designed to order.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Pastries</h3>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h4>Golden Croissants</h4>
+          <p>Buttery, flaky layers baked fresh each morning.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Vetkoek</h4>
+          <p>Traditional fried dough bread, soft on the inside.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Fruit Muffins</h4>
+          <p>Moist muffins with seasonal fruit folded through.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Cookies &amp; Treats</h3>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h4>Oat &amp; Raisin Cookies</h4>
+          <p>Chewy, wholesome, baked in small batches.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Chocolate Chip Cookies</h4>
+          <p>Crisp edges, soft centres, loaded with chocolate.</p>
+        </div>
+        <div class="menu-item">
+          <h4>Mini Cupcakes</h4>
+          <p>Bite-sized and perfect for parties, sold by the dozen.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="menu-note">Prices and full flavour options shared on request — message us on WhatsApp for today's list.</p>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-inner about-inner">
+    <div class="about-copy">
+      <p class="eyebrow">Our Story</p>
+      <h2 class="section-title">Baked by hand, run from the heart</h2>
+      <p>Dimakatso's Bakery was started by <strong>Mulaudzi Innocentia Dimakatso</strong>, who turned a love of baking into a bakery that bakes everything to order — bread, cakes, pastries and treats — the same way it would be made at home.</p>
+      <p>There's no factory line here. Every order is mixed, shaped and baked by hand, in small batches, so what reaches you is always fresh.</p>
+      <div class="about-points">
+        <div class="point"><span class="point-mark">✓</span>Baked fresh, never frozen</div>
+        <div class="point"><span class="point-mark">✓</span>Made to order, every time</div>
+        <div class="point"><span class="point-mark">✓</span>A personal touch on every cake</div>
+      </div>
+    </div>
+    <div class="about-gallery">
+      <img src="Assets/1.jpg" alt="Mulaudzi Innocentia Dimakatso, founder of Dimakatso's Bakery, in her chef whites" class="about-photo-main">
+      <img src="Assets/3.jpg" alt="Innocentia tasting a fresh bake" class="about-photo-small">
+      <img src="Assets/2.jpg" alt="Innocentia, founder of Dimakatso's Bakery" class="about-photo-small">
+    </div>
+  </div>
+</section>
+
+<section class="section order" id="order">
+  <div class="section-inner order-inner">
+    <p class="eyebrow center">Place an Order</p>
+    <h2 class="section-title center">Fresh from the oven, straight to you</h2>
+    <p class="order-sub">Send us a WhatsApp message with what you'd like, how many, and when you need it by — we'll confirm price and pickup or delivery.</p>
+    <a href="https://wa.me/27658123614?text=Hi%20Dimakatso's%20Bakery%2C%20I'd%20like%20to%20place%20an%20order" target="_blank" rel="noopener" class="btn-primary btn-large">Message us on WhatsApp</a>
+    <p class="order-phone">Or call/WhatsApp directly: <a href="tel:+27658123614">065 812 3614</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Dimakatso's Bakery</div>
+    <p class="footer-owner">Owned &amp; baked by Mulaudzi Innocentia Dimakatso</p>
+    <p class="footer-contact"><a href="tel:+27658123614">065 812 3614</a> &middot; <a href="https://wa.me/27658123614" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="footer-copy">&copy; 2026 Dimakatso's Bakery. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
